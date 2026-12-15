@@ -24,7 +24,7 @@ Settings → General 里的开关：
 
 ## 环境要求
 
-- DeepSeek Harness `0.2.1-rc.2` – `0.2.x`，Web UI profile。
+- DeepSeek Harness 0.2.0 及以上（`engines.dsh: >=0.2.0-0`），Web UI profile。
 - 支持 **WebGL2** + `EXT_color_buffer_float` 的浏览器（近几年的桌面浏览器）。不支持时插件完全不生效，界面保持原样。
 
 ## 安装

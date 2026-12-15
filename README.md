@@ -24,7 +24,7 @@ The switch in Settings → General:
 
 ## Requirements
 
-- DeepSeek Harness `0.2.1-rc.2` – `0.2.x` with the Web UI profile.
+- DeepSeek Harness 0.2.0 or later (`engines.dsh: >=0.2.0-0`) with the Web UI profile.
 - A browser with **WebGL2** plus `EXT_color_buffer_float` (recent desktop browsers). Without it the plugin stays completely inert and the UI remains unchanged.
 
 ## Install

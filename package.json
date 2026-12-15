@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-agy-bg",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "DeepSeek Harness Web UI plugin: a mouse-following WebGL particle background recreated from antigravity.google, with a Settings toggle and light/dark palettes.",
   "type": "module",
   "license": "MIT",
@@ -45,7 +45,7 @@
   ],
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.0-0"
   },
   "dsh": {
     "manifestVersion": 1,
